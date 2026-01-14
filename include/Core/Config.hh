@@ -1,0 +1,4 @@
+#pragma once
+
+#define CONFIG_GLFW_WINDOW_MAJOR 3
+#define CONFIG_GLFW_WINDOW_MINOR 3
